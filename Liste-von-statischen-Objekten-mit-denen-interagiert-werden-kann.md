@@ -4,6 +4,7 @@
 * Rolltreppen können benutzt werden um Gegenstände über Stockwerke zu transportieren(wenn Strom da ist schnell sonst langsam)
 * Löcher im Boden können benutzt werden um Gegenstände hinunter zu werfen, oder um runter zu springen.
 * Motor, wenn kaputt repariert werden mit __Schraubenschlüssel__
+* Weinflasche, die getrunken werden kann, wenn man länger nicht getrunken hat um __Korken__ zu bekommen
 * Steuerrad zum Steuern
 * Kaputtes Steuerrad kann mit __Schraubenschlüssel__, wie Normales Steuerrad benutzt werden
 * Luftfilter, wenn verstopft kann mit __Pömpel__ befreit werden
