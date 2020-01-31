@@ -1,5 +1,5 @@
 * Bett kann immer abgezogen werden um __Bettlaken__ zu bekommen
-* Loch kann gestopft werden/ Wasser kann mit __Wassereimer__ aufgefangen werden
+* Loch kann mit __Bettlaken__ oder __Korken__ gestopft werden/ Wasser kann mit __Wassereimer__ aufgefangen werden
 * Motor, wenn kaputt repariert werden mit __Schraubenschlüssel__
 * Steuerrad zum Steuern
 * Kaputtes Steuerrad kann mit __Schraubenschlüssel__, wie Normales Steuerrad benutzt werden
