@@ -2,7 +2,7 @@
 * Loch kann mit __Bettlaken__ oder __Korken__ gestopft werden/ Wasser kann mit __Wassereimer__ aufgefangen werden
 * Leitern können benutzt werden um Räume zu wechseln(ohne Gegenstände)
 * Rolltreppen können benutzt werden um Gegenstände über Stockwerke zu transportieren(wenn Strom da ist schnell sonst langsam)
-* Löcher im Boden können benutzt werden um Gegenstände hinunter zu werfen, oder um runter zu springen.
+* Falltüren im Boden können benutzt werden um Gegenstände hinunter zu werfen, oder um runter zu springen.
 * Motor, wenn kaputt repariert werden mit __Schraubenschlüssel__
 * Weinflasche, die getrunken werden kann, wenn man länger nicht getrunken hat um __Korken__ zu bekommen
 * Steuerrad zum Steuern
